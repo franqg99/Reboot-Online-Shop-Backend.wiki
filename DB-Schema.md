@@ -23,3 +23,5 @@ img:        | string
 price:      | number
 size:       | string
 description:| string
+category:   | string
+subcategory:| string
