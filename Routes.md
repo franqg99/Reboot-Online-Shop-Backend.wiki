@@ -1,7 +1,7 @@
 ## API ROUTES
 Please note that all routes in this API should be called with the `/api` prefix before the endpoint:
 ```
-POST http://localhost:3000/api/auth/signup (editar con nuesto LocalHost)
+POST http://localhost:3000/api/auth/signup
 ```
 ### AUTHENTICATION ENDPOINTS
 METHOD | URL                | What does it do
