@@ -17,17 +17,15 @@ DELETE | `/:userID`             | Delete User By Id
 PUT    | `/:userID`             | Update User By Id
 
 
-### PRODUCTS ENDPOINTS 
-All these endpoints require a `token` to be sent within the HTTP Headers.
+### PRODUCTS ENDPOINTS
 METHOD | URL                     | What does it do
 -------|-------------------------|---------------------------------
-GET    | `/`                     | Get all products
-POST   | `/`                     | Search Products by categories or product name
+GET    | `/`                     | Get all products or by query
+POST   | `/`                     | Create product
 
 
 ### PURCHASES ENDPOINTS 
 All these endpoints require a `token` to be sent within the HTTP Headers.
 METHOD | URL                     | What does it do
 -------|-------------------------|---------------------------------
-GET    | `/`                     | Get all products
-POST   | `/`                     | Search Products by categories or product name
+POST   | `/`                     | Add products to purchase
