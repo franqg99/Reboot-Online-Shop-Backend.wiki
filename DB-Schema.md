@@ -1,10 +1,10 @@
 # Users
 
-KEY        | TYPE
------------|---------------
-name       | string
-email      | string
-password   | string
+KEY        | TYPE          | REQUIRED
+-----------|---------------| ---
+name       | string | yes
+email      | string | yes
+password   | string | yes
 country    | string
 street     | string
 post_code  | string
@@ -14,19 +14,19 @@ county     | string
 
 # Products
 
-KEY         | TYPE
-------------|---------------
-name        | string
-img_url     | string
-price       | number
-size        | string, enum: [`S`, `M`, `L`, `XL`]
-description | string
-category    | string
+KEY         | TYPE           | REQUIRED
+------------|--------------- | ----
+name        | string | yes
+img_url     | string | yes
+price       | number | yes
+size        | string, enum: [`S`, `M`, `L`, `XL`]  | no
+description | string | yes
+category    | string | yes
 
 # Purchases
 
-KEY         | TYPE
-------------|---------------
-user        | ref: `User`
-detail      | [{product: Product, quantity: number, price: number}]
-created_at  | Date
+KEY         | TYPE           | REQUIRED
+------------|--------------- | ---
+user        | ref: `User` | yes
+detail      | [{product: Product, quantity: number, price: number}] | yes
+created_at  | Date | no
