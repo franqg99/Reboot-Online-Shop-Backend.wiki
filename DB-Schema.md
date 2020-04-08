@@ -2,26 +2,31 @@
 
 KEY        | TYPE
 -----------|---------------
-_id:       | Object_id
-name:      | string
-e-mail:    | string
-password:  | string
-¿phone:    | number?
-country:   | string
-street:    | string
-post_code: | string
-city:      | string
-county:    | string
-user_cart: | [products_id]
+name       | string
+email      | string
+password   | string
+country    | string
+street     | string
+post_code  | string
+city       | string
+county     | string
+
 
 # Products
+
 KEY         | TYPE
 ------------|---------------
-_id:        | Object_id
-name:       | string
-img:        | string
-price:      | number
-size:       | string
-description:| string
-category:   | string
-subcategory:| string
+name        | string
+img_url     | string
+price       | number
+size        | string, enum: [`S`, `M`, `L`, `XL`]
+description | string
+category    | string
+
+# Purchases
+
+KEY         | TYPE
+------------|---------------
+user        | ref: `User`
+detail      | [{product: Product, quantity: number, price: number}]
+created_at  | Date
