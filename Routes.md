@@ -10,6 +10,7 @@ POST   | `auth/signup`  | Create a new account
 POST   | `auth/login`   | Authenticates a user
 
 ### USERS ENDPOINTS
+All these endpoints require a `token` to be sent within the HTTP Headers.
 METHOD | URL                    | What does it do
 -------|------------------------|---------------------------------
 GET    | `/:userID`             | Get User By Id
