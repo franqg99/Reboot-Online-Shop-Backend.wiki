@@ -15,11 +15,19 @@ METHOD | URL                    | What does it do
 GET    | `/:userID`             | Get User By Id
 DELETE | `/:userID`             | Delete User By Id
 PUT    | `/:userID`             | Update User By Id
-POST   | `/:userID/:productId`  | (Authenticated) Add Product By Id (Bought)
-GET    | `/`                    | Get All Bought Products
+
 
 ### PRODUCTS ENDPOINTS 
 All these endpoints require a `token` to be sent within the HTTP Headers.
 METHOD | URL                     | What does it do
 -------|-------------------------|---------------------------------
+GET    | `/`                     | Get all products
+POST   | `/`                     | Search Products by categories or product name
+
+
+### PURCHASES ENDPOINTS 
+All these endpoints require a `token` to be sent within the HTTP Headers.
+METHOD | URL                     | What does it do
+-------|-------------------------|---------------------------------
+GET    | `/`                     | Get all products
 POST   | `/`                     | Search Products by categories or product name
